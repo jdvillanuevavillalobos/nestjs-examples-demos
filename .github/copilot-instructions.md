@@ -1,0 +1,2 @@
+- todos los funciones deben tener comendarios jsdoc
+- todos los comentarios son en idioma español luego todo debe ser en ingles incluido carpetas, archivos, variables, funciones, clases, interfaces, etc
